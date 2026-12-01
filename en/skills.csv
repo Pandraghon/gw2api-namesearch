@@ -146,7 +146,6 @@
 "Water Blast",5549
 "Ice Spike",5550
 "Healing Rain",5551
-"Lightning Surge",5552
 "Gust",5553
 "Mist Form",5554
 "Magnetic Wave",5555
@@ -205,13 +204,11 @@
 "Static Field",5671
 "Phoenix",5675
 "Fire Shield",5678
-"Flame Burst",5679
 "Burning Retreat",5680
 "Geyser",5681
 "Windborne Speed",5682
 "Unsteady Ground",5683
 "Magnetic Aura",5685
-"Shock Wave",5686
 "Updraft",5687
 "Earthquake",5690
 "Ring of Fire",5691
@@ -551,11 +548,11 @@
 "Siren's Call",10258
 "Blinding Tide",10259
 "Illusion of Drowning",10260
-"Phantasmal Disenchanter",10267
+"Phantasmal Warden",10267
 "Winds of Chaos",10273
 "Illusionary Counter",10276
 "Illusionary Riposte",10280
-"Phantasmal Warden",10282
+"Phantasmal Disenchanter",10282
 "The Prestige",10285
 "Diversion",10287
 "Ether Bolt",10289
@@ -2240,7 +2237,7 @@
 "Desert Shroud",44663
 "Mirage Mirror",44677
 "Charged Strike",44681
-"Three Round Burst",44695
+"Three-Round Burst",44695
 "Lacerating Chop",44791
 "Ethereal Chop",44840
 "Sword of Justice",44846

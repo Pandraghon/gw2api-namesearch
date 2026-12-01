@@ -146,7 +146,6 @@
 "Explosion aqueuse",5549
 "Tesson de glace",5550
 "Pluie curative",5551
-"Décharge foudroyante",5552
 "Rafale",5553
 "Apparence nébuleuse",5554
 "Onde magnétique",5555
@@ -205,13 +204,11 @@
 "Champ statique",5671
 "Phénix",5675
 "Bouclier de feu",5678
-"Explosion de flammes",5679
 "Retraite enflammée",5680
 "Geyser",5681
 "Vitesse du vent",5682
 "Sol instable",5683
 "Aura magnétique",5685
-"Onde de choc",5686
 "Courant ascendant",5687
 "Séisme",5690
 "Cercle de feu",5691
@@ -551,11 +548,11 @@
 "Appel de la sirène",10258
 "Marée aveuglante",10259
 "Illusion de noyade",10260
-"Désenchanteur fantasmagorique",10267
+"Gardien fantasmagorique",10267
 "Vents du Chaos",10273
 "Contre illusoire",10276
 "Riposte illusoire",10280
-"Gardien fantasmagorique",10282
+"Désenchanteur fantasmagorique",10282
 "Prestidigitation",10285
 "Diversion",10287
 "Trait éthéré",10289

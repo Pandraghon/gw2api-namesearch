@@ -146,7 +146,6 @@
 "Wasserentladung",5549
 "Eisdorn",5550
 "Heilender Regen",5551
-"Blitzwelle",5552
 "Böe",5553
 "Nebelform",5554
 "Magnetwelle",5555
@@ -205,13 +204,11 @@
 "Statikfeld",5671
 "Phönix",5675
 "Feuerschild",5678
-"Flammenausbruch",5679
 "Brennender Rückzug",5680
 "Geysir",5681
 "Windgeschwindigkeit",5682
 "Schwankender Boden",5683
 "Magnetaura",5685
-"Stoßwelle",5686
 "Aufwind",5687
 "Erdbeben",5690
 "Feuerring",5691
@@ -551,11 +548,11 @@
 "Sirenengesang",10258
 "Blendende Flut",10259
 "Illusion des Ertrinkens",10260
-"Trügerischer Entzauberer",10267
+"Trügerische Wache",10267
 "Winde des Chaos",10273
 "Illusionärer Konter",10276
 "Illusionäre Riposte",10280
-"Trügerische Wache",10282
+"Trügerischer Entzauberer",10282
 "Das Prestige",10285
 "Ablenkung",10287
 "Ätherbolzen",10289
