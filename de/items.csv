@@ -24858,12 +24858,14 @@
 "Orrianischer Dolch der Rage",33026
 "Orrianischer Fokus der Vision",33028
 "Orrianischer Fokus der Treffsicherheit",33029
+"Orrianischer Fokus der Rage",33030
 "Orrianisches Langschwert der Vision",33032
 "Orrianisches Langschwert der Rage",33034
 "Orrianischer Schmetterer der Vision",33036
 "Orrianischer Speer der Vision",33040
 "Orrianischer Bogen der Vision",33044
 "Orrianischer Bogen der Treffsicherheit",33045
+"Orrianischer Bogen der Rage",33046
 "Orrianischer Streitkolben der Treffsicherheit",33049
 "Orrianischer Streitkolben der Rage",33050
 "Orrianische Pistole der Vision",33052
@@ -24873,6 +24875,7 @@
 "Orrianisches Gewehr der Treffsicherheit",33057
 "Orrianisches Zepter der Rage",33062
 "Orrianischer Schild des Blutes",33063
+"Orrianischer Schild der Rage",33066
 "Orrianischer Kurzbogen der Vision",33068
 "Orrianischer Kurzbogen der Treffsicherheit",33069
 "Orrianischer Kurzbogen der Rage",33070
@@ -25063,6 +25066,7 @@
 "Zeremonielles Zepter der Rage",33405
 "Zeremonielles Bollwerk der Rage",33409
 "Zeremonieller Kurzbogen des Blutes",33410
+"Zeremonieller Kurzbogen der Rage",33413
 "Zeremonielle Speerschleuder der Rage",33417
 "Zeremonieller Knüttel der Rage",33421
 "Zeremonieller Säbel der Treffsicherheit",33424
@@ -74453,6 +74457,7 @@
 "Grothmar-Tal",110403
 "Abgrund-Agonie-Linse (rechts)",110404
 "Rata Sum",110405
+"Schwarzlöwen-Gewächshaus-Rezept des Gärtners",110407
 "Doric-See",110408
 "Hoelbrak",110409
 "Abgrund-Agonie-Linse (links)",110410
@@ -74497,6 +74502,7 @@
 "Himmlische Agonie-Linse (links)",110458
 "Pavillon der Tausend Meere",110459
 "Ei-Kammer in Tarir",110460
+"Gewächshaus-Stuhl des Gärtners",110462
 "Himmlische Agonie-Linse (links)",110463
 "Eine zerschmetterte Vision",110464
 "Sandgepeitschte Inseln",110466
@@ -74525,3 +74531,4 @@
 "Skin für Schicker fließender Rock",110497
 "Auge des Nordens",110498
 "Mini schwarzer Terrierwelpe",110499
+"Gärtner-Kleidungsset",110501

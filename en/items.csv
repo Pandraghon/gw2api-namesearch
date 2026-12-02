@@ -24858,12 +24858,14 @@
 "Orrian Dagger of Rage",33026
 "Orrian Focus of Vision",33028
 "Orrian Focus of Accuracy",33029
+"Orrian Focus of Rage",33030
 "Orrian Longsword of Vision",33032
 "Orrian Longsword of Rage",33034
 "Orrian Smasher of Vision",33036
 "Orrian Spear of Vision",33040
 "Orrian Bow of Vision",33044
 "Orrian Bow of Accuracy",33045
+"Orrian Bow of Rage",33046
 "Orrian Mace of Accuracy",33049
 "Orrian Mace of Rage",33050
 "Orrian Pistol of Vision",33052
@@ -24873,6 +24875,7 @@
 "Orrian Rifle of Accuracy",33057
 "Orrian Scepter of Rage",33062
 "Orrian Shield of Blood",33063
+"Orrian Shield of Rage",33066
 "Orrian Short Bow of Vision",33068
 "Orrian Short Bow of Accuracy",33069
 "Orrian Short Bow of Rage",33070
@@ -25063,6 +25066,7 @@
 "Ceremonial Scepter of Rage",33405
 "Ceremonial Bulwark of Rage",33409
 "Ceremonial Short Bow of Blood",33410
+"Ceremonial Short Bow of Rage",33413
 "Ceremonial Speargun of Rage",33417
 "Ceremonial Stave of Rage",33421
 "Ceremonial Sabre of Accuracy",33424
@@ -74453,6 +74457,7 @@
 "Grothmar Valley",110403
 "Abyssal Agony Lens (Right)",110404
 "Rata Sum",110405
+"Black Lion Gardener's Greenhouse Recipe",110407
 "Lake Doric",110408
 "Hoelbrak",110409
 "Abyssal Agony Lens (Left)",110410
@@ -74497,6 +74502,7 @@
 "Celestial Agony Lens (Left)",110458
 "Thousand Seas Pavilion",110459
 "Egg Chamber in Tarir",110460
+"Gardener's Greenhouse Chair",110462
 "Celestial Agony Lens (Left)",110463
 "A Shattered Vision",110464
 "Sandswept Isles",110466
@@ -74525,3 +74531,4 @@
 "Fancy Flowing Skirt Skin",110497
 "Eye of the North",110498
 "Mini Black Terrier Pup",110499
+"Gardener's Outfit",110501

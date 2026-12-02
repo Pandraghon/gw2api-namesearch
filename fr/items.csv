@@ -24858,12 +24858,14 @@
 "Dague orrienne de rage",33026
 "Focus orrien de Vision",33028
 "Focus orrien d'exactitude",33029
+"Focus orrien de rage",33030
 "Épée longue orrienne de Vision",33032
 "Épée longue orrienne de rage",33034
 "Concasseur orrien de Vision",33036
 "Lance orrienne de Vision",33040
 "Arc orrien de Vision",33044
 "Arc orrien d'exactitude",33045
+"Arc orrien de rage",33046
 "Masse orrienne d'exactitude",33049
 "Masse orrienne de rage",33050
 "Pistolet orrien de Vision",33052
@@ -24873,6 +24875,7 @@
 "Fusil orrien d'exactitude",33057
 "Sceptre orrien de rage",33062
 "Bouclier orrien de sang",33063
+"Bouclier orrien de rage",33066
 "Arc court orrien de Vision",33068
 "Arc court orrien d'exactitude",33069
 "Arc court orrien de rage",33070
@@ -25063,6 +25066,7 @@
 "Sceptre de cérémonie de rage",33405
 "Rempart de cérémonie de rage",33409
 "Arc court de cérémonie de sang",33410
+"Arc court de cérémonie de rage",33413
 "Lance-harpon de cérémonie de rage",33417
 "Hampe de cérémonie de rage",33421
 "Sabre de cérémonie d'exactitude",33424
@@ -74453,6 +74457,7 @@
 "Vallée de Grothmar",110403
 "Lentille d'agonie abyssale (droite)",110404
 "Rata Sum",110405
+"Recette : serre de jardinier du Lion noir",110407
 "Lac Doric",110408
 "Hoelbrak",110409
 "Lentille d'agonie abyssale (gauche)",110410
@@ -74497,6 +74502,7 @@
 "Lentille d'agonie céleste (gauche)",110458
 "Pavillon des mille mers",110459
 "Salle de l'œuf à Tarir",110460
+"Chaise de serre de jardinier",110462
 "Lentille d'agonie céleste (gauche)",110463
 "Une vision brisée",110464
 "Îles de Ventesable",110466
@@ -74525,3 +74531,4 @@
 "Apparence de jupe élégante fluide",110497
 "Œil du Nord",110498
 "Mini-chiot terrier noir",110499
+"Tenue de jardinier",110501
