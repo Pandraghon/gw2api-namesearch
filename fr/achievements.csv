@@ -8367,11 +8367,15 @@
 "Finisseur d'histoire de \"L'Épopée du givre\"",9491
 "Armure légendaire : glorieux ardent, glorieux du Héros",9492
 "Accessoire légendaire : Discorde infinie",9493
+"Prouesse JcJ : pourfendeur des Brumes I",9494
 "Arme légendaire : End of Dragons",9495
 "Fléau des dolyaks : niveau 3",9499
+"Foule d'événements : élimination de boss de raid",9502
+"Foule d'événements : élimination de boss de raid",9505
 "Maîtrise des Rives de l'Elon",9506
 "Entraîneur de maîtrises : Tyrie centrale",9512
 "Razziafelis de compagnie",9513
+"Protecteur de monde : éliminations de joueurs",9518
 "Maîtrise des Contrées sauvages d'argent",9519
 "Finisseur d'histoire de \"Secrets of the Obscure\"",9524
 "Amulette légendaire : Transcendance",9526
@@ -8400,19 +8404,23 @@
 "Finisseur d'histoire de \"Janthir Wilds\"",9601
 "Champion du JcJ",9606
 "Accomplisseur",9609
+"Foule d'événements : éliminations de boss de raid en session rapide",9623
 "Prouesse JcJ : gladiateur des Brumes I",9625
 "Combat de raid : Guerre froide",9626
+"Protecteur de monde : éliminations de joueurs",9632
 "Amulette légendaire : Tenue du champion prismatique",9635
 "Tout ce que nous voyons est à nous : niveau 3",9637
 "Achèvement de carte : défis de héros terminés",9641
 "Fouilleur d'histoire secondaire : End of Dragons",9644
 "Propriétaire d'arme légendaire",9646
+"Foule d'événements : éliminations de boss de raid en session rapide",9651
 "Ère du McM : archétypes libres",9653
 "Adepte des fractales",9654
 "Prenez tout ce que vous voyez : niveau 3",9655
 "Achèvement de carte : sites remarquables découverts",9656
 "Finisseur d'histoire de la saison 2",9658
 "Vestibule des esprits",9664
+"Prouesse JcJ : victoires en matchs classés I",9668
 "Véritable dépensier : les fondamentaux",9677
 "Conquérant : niveau 21",9680
 "Préparatifs légendaires",9686
@@ -8420,6 +8428,7 @@
 "Entraîneur de maîtrises : Secrets of the Obscure",9695
 "Tout ce que nous voyons est à nous : niveau 3",9696
 "Pourfendeur : niveau 27",9700
+"Ramassage : mondial",9701
 "Préparatifs de combat",9702
 "Accomplisseur acclamé",9703
 "Finisseur de combat de raid : Secrets of the Obscure",9704
@@ -8452,6 +8461,7 @@
 "Prouesse JcJ : matchs Forteresse I",9770
 "Roi du château : niveau 3",9772
 "Armure légendaire : héros triomphant",9773
+"Ramassage : mondial",9774
 "Propriétaire de sac à dos légendaire : Ad Infinitum",9782
 "Propriétaire d'arme légendaire : Castora",9791
 "Maîtrise de l'Oasis de cristal",9792
@@ -8459,6 +8469,7 @@
 "Entraîneur de maîtrises : End of Dragons",9795
 "Achèvement de carte : sites remarquables découverts",9798
 "Finisseur de collections de spécialisation : Path of Fire",9799
+"Prouesse JcJ : gladiateur des Brumes II",9805
 "Foule d'événements : méta-succès de festival annuel",9812
 "Entraîneur de maîtrises : Janthir Wilds",9813
 "Maîtrise des Hauts Faits du Joueur contre Joueur",9819
@@ -8470,6 +8481,7 @@
 "Préparatifs d'exploration",9841
 "Prouesse JcJ : gladiateur des Brumes I",9844
 "Achèvement de carte : panoramas découverts",9847
+"Prouesse JcJ : pourfendeur des Brumes I",9848
 "Vengeur du royaume : niveau 3",9849
 "Enquête invasive",9851
 "Meilleur ami des dolyaks de bât : niveau 3",9853
@@ -8486,6 +8498,7 @@
 "Fouilleur d'histoire secondaire : Secrets of the Obscure",9886
 "N'approchez pas ! : niveau 2",9889
 "Maître des maîtrises : saison 3",9890
+"Prouesse JcJ : gladiateur des Brumes II",9892
 "Propriétaire de rune légendaire",9893
 "Anneau légendaire : Confluence",9895
 "Finisseur de combat de raid : End of Dragons",9896
@@ -8558,6 +8571,7 @@
 "Sanctuaire de Nabkha",10093
 "Finisseur d'histoire de \"End of Dragons\"",10095
 "Arme légendaire : Heart of Thorns",10096
+"Prouesse JcJ : victoires en matchs classés I",10098
 "Prouesse JcJ : matchs Forteresse I",10100
 "Fana des raids en session rapide",10101
 "Ce n'est pas la place qui manque ici : niveau 3",10105
@@ -8566,6 +8580,7 @@
 "Armure légendaire : glorieux ardent, glorieux du Héros",10116
 "Meilleur ami des dolyaks de bât : niveau 3",10118
 "Collection d'armes au cœur de soleil",10119
+"Finisseur de raid : Visions of Eternity",10120
 "Panthéon des Hauts Faits : introduction",10122
 "Maître artisan",10127
 "Commandement suprême",10134
