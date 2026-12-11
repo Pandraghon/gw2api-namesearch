@@ -8376,13 +8376,18 @@
 "PvP Prowess: Stronghold Matches II",9510
 "Mastery Trainer: Central Tyria",9512
 "Warclaw Companion",9513
+"Eventful: Convergences",9517
 "World Warden: Player Kills",9518
 "The Silverwastes Mastery",9519
+"World Warden: Keep Capturer",9522
 "Secrets of the Obscure Story Completionist",9524
 "Legendary Amulet: Transcendence",9526
 "Going Camping: Tier 3",9528
 "PvP Era: Freeform Builds",9529
+"World Warden: Castle Capturer",9530
+"World Warden: Tower Capturer",9533
 "Legendary Weapon Owner: Central Tyria",9534
+"Monument to World vs. World Mastery",9535
 "Miniature Aficionado",9540
 "Legendary Armor: Triumphant Hero",9543
 "Dragon's Stand Mastery",9544
@@ -8390,12 +8395,15 @@
 "Mastery Trainer: Heart of Thorns",9547
 "Dry Top Mastery",9552
 "Ready for Battle",9553
+"World Warden: Keep Capturer",9563
 "Master of Masteries: Path of Fire",9566
 "Fractal Era: Freeform Builds",9567
 "God Walking Amongst Mortals",9571
+"World Warden: Objective Defender",9573
 "Legendary Armor: Obsidian",9579
 "PvP Map Specialist",9580
 "Eventful: Annual Festival Meta-achievement",9582
+"World Warden: Objective Capturer",9583
 "Map Completion: Renown Hearts Completed",9584
 "WvW Era: Freeform Builds",9587
 "Monument to Fundamentals Mastery",9588
@@ -8413,6 +8421,7 @@
 "World Warden: Player Kills",9632
 "Legendary Amulet: Prismatic Champion's Regalia",9635
 "All We See, We Own: Tier 3",9637
+"Hall of Monuments Mastery",9639
 "Map Completion: Hero Challenges Completed",9641
 "Side Story Delver: End of Dragons",9644
 "Legendary Weapon Owner",9646
@@ -8421,11 +8430,13 @@
 "Fractal Adept",9654
 "Take Everything in Sight: Tier 3",9655
 "Map Completion: Points of Interest Discovered",9656
+"World Warden: Caravan Killer",9657
 "Season 2 Story Completionist",9658
 "Spirit Vestibule",9664
 "PvP Prowess: Ranked Matches Winner I",9668
 "Big Spender: Fundamentals",9677
 "Conqueror: Tier 21",9680
+"World Warden: Tower Capturer",9681
 "Jumping Puzzle Master",9682
 "Ready for Legend",9686
 "Legendary Accessory: Stella Radians",9692
@@ -8440,12 +8451,14 @@
 "PvP Prowess: Stronghold Matches II",9708
 "Master of Masteries: Icebrood Saga",9710
 "Legendary Backpack Owner",9711
+"Triple PvP Champion",9713
 "Monument to World vs. World Mastery",9715
 "PvP Prowess: Push Matches I",9716
 "Take Everything in Sight: Tier 3",9717
 "Domain of Vabbi Mastery",9720
 "Legendary Accessory: Strife Unending",9722
 "Legendary Armor Piece Owner",9723
+"World Warden: Castle Capturer",9724
 "Living World Season 3 Side Story Completionist",9727
 "Legendary Weapon Triple Threat",9729
 "Map Completion: Renown Hearts Completed",9732
@@ -8463,12 +8476,15 @@
 "PvP League Leaderboard Contender",9764
 "Mastery Trainer: Icebrood Saga",9765
 "Respected Achiever",9766
+"World Warden: Camp Capturer",9767
 "Eventful: Fractal Finesser",9769
 "PvP Prowess: Stronghold Matches I",9770
+"Eventful: Tyrian Emergency Responder",9771
 "King of the Castle: Tier 3",9772
 "Legendary Armor: Triumphant Hero",9773
 "Resourceful: Worldwide",9774
 "Legendary Backpack Owner: Ad Infinitum",9782
+"PvP Prowess: Push Matches II",9790
 "Legendary Weapon Owner: Castora",9791
 "Crystal Oasis Mastery",9792
 "Master of Masteries: Season 1",9794
@@ -8476,6 +8492,7 @@
 "Map Completion: Points of Interest Discovered",9798
 "Specialization Collection Completer: Path of Fire",9799
 "PvP Prowess: Gladiator of the Mists II",9805
+"Monument to Player vs. Player Mastery",9806
 "Eventful: Annual Festival Meta-achievement",9812
 "Mastery Trainer: Janthir Wilds",9813
 "Monument to Player vs. Player Mastery",9819
@@ -8501,6 +8518,7 @@
 "Specialization Collection Completionist: Heart of Thorns",9874
 "Map Completion: Hero Challenges Completed",9877
 "Closer to the Stars",9879
+"PvP Prowess: Ranked Matches Winner II",9882
 "Map Completion: Maps Completed",9883
 "Legendary Ring Owner",9884
 "Legendary Armor Set Owner",9885
@@ -8512,6 +8530,7 @@
 "Legendary Ring: Conflux",9895
 "Raid Encounter Completer: End of Dragons",9896
 "Legendary Armor Piece Owner",9897
+"World Warden: Caravan Killer",9899
 "Legendary Backpack: Warbringer",9902
 "Ready for Exploration",9905
 "Gladiator: Tier 5",9908
@@ -8519,6 +8538,7 @@
 "Eventful: Tyrian Event Completionist",9919
 "Let Adventure Begin",9923
 "Gladiator: Tier 5",9925
+"World Warden: Camp Capturer",9930
 "Legendary Amulet: Transcendence",9934
 "Legendary Accessory: Vision",9935
 "Miniature Aficionado",9938
@@ -8530,6 +8550,7 @@
 "Eventful: Fractal Finesser",9950
 "Elonian Minidungeon Completionist",9952
 "God of WvW",9953
+"PvP Prowess: Slayer of the Mists II",9955
 "Let Adventure Begin",9961
 "Legendary Ring: Coalescence",9964
 "Raid Encounter Completer: Icebrood Saga",9965
@@ -8553,6 +8574,7 @@
 "Commander of Commanders",10025
 "Lair of Zommoros",10026
 "Slayer: Tier 27",10030
+"World Warden: Objective Capturer",10032
 "Eventful: Tyrian Event Completionist",10033
 "Legendary Ring Owner",10037
 "Map Completion: Waypoints Unlocked",10038
@@ -8568,6 +8590,7 @@
 "Specialization Collection Completer: End of Dragons",10065
 "Map Completion: Vistas Discovered",10068
 "It's Quite Roomy in Here: Tier 3",10070
+"PvP Prowess: Push Matches II",10072
 "PvP Map Specialist",10073
 "PvP Prowess: Push Matches I",10075
 "Monument to Fundamentals Mastery",10076
@@ -8577,11 +8600,14 @@
 "Legendary Weapon Owner",10083
 "Eventful: Tyrian Rift Sealer",10085
 "Fashion Forefront",10087
+"World Warden: Objective Defender",10088
+"Triple PvP Champion",10089
 "PvP Prowess: Conqueror of the Mists",10091
 "Sanctum of Nabkha",10093
 "End of Dragons Story Completionist",10095
 "Legendary Weapon: Heart of Thorns",10096
 "PvP Prowess: Ranked Matches Winner I",10098
+"PvP Prowess: Slayer of the Mists II",10099
 "PvP Prowess: Stronghold Matches I",10100
 "Raid Quickplay Frequenter",10101
 "It's Quite Roomy in Here: Tier 3",10105

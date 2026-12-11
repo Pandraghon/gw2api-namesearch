@@ -74546,7 +74546,9 @@
 "Skin für Flammenzauberer-Zepter",110512
 "Kriegerdenkmal-Stab",110514
 "Skin für Sonnenkern-Kriegshorn",110516
+"Einhand-Platz 1: Schwarz",110518
 "Skin für Kriegerdenkmal-Speer",110519
+"Rezept: Monument-Banner der Legende – WvW",110521
 "Monument-Flammenschalen-Säule – Nicht erleuchtet",110522
 "Monument-Banner – PvP",110526
 "Monument-Adler-Säule",110527
@@ -74566,17 +74568,23 @@
 "Skin für Sonnenkern-Streitkolben",110547
 "Skin für Flammenzauberer-Pistole",110549
 "Rezept: Monument-Flammenschale – Nicht erleuchtet",110550
+"Zweihand-Platz 3: Grau",110551
 "Skin für Sonnenkern-Pistole",110553
 "Gestirnter Sonnenwend-Dolch",110555
 "Kriegerdenkmal-Schwert",110556
+"Einhand-Platz 6: Schwarz",110558
 "Rezept: Monument-Banner – Kern",110559
+"Monument-Banner der Legende – WvW",110561
 "Einhand-Platz 5: Standard",110562
+"Einhand-Platz 2: Schwarz",110565
 "Skin für Flammenzauberer-Fokus",110566
 "Himmlischer Monument-Kurzbogen",110567
 "Rezept: Monument-Banner des Helden – WvW",110569
 "Mein Zuhause",110572
 "Offiziersandenken-Großschwert",110573
 "\"/Feiern\"-Emote-Foliant",110574
+"Zweihand-Platz 4: Schwarz",110576
+"Zweihand-Platz 4: Grau",110579
 "Zweihand-Platz 6: Leer",110582
 "Gestirnter Sonnenwend-Fokus",110584
 "Skin für Flammenzauberer-Dolch",110585
@@ -74584,8 +74592,10 @@
 "Monument-Waffen-Auswahlkiste",110589
 "Kriegerdenkmal-Speer",110590
 "Skin für Sonnenkern-Axt",110591
+"Monument-Banner des Helden – PvP",110592
 "Kriegerdenkmal-Großschwert",110598
 "Gestirntes Sonnenwend-Schwert",110600
+"Zweihand-Platz 3: Schwarz",110601
 "Skin für Stiefel des Letzten Wachpostens",110602
 "Skin für Sonnenkern-Langbogen",110604
 "Torverbindung Domäne Kourna",110606
@@ -74602,6 +74612,7 @@
 "Torverbindung Jahai-Klippen",110630
 "Einhand-Platz 2: Standard",110634
 "Kein Banner",110635
+"Zweihand-Platz 1: Schwarz",110636
 "Gestirnter Sonnenwend-Langbogen",110638
 "Torverbindung Glutbucht",110641
 "Monument-Banner der Legende – Kern",110643
@@ -74625,11 +74636,13 @@
 "Rezept: Monument-Banner – PvP",110672
 "Skin für Sonnenkern-Fokus",110673
 "Himmlischer Monument-Speer",110675
+"Verschlossener Kasten des Prismatischen Champions 1",110677
 "Torverbindung Blutsteinsumpf",110678
 "Monument-Banner – Kern",110680
 "Einhand-Platz 1: Standard",110681
 "Monument-Banner – WvW",110685
 "Skin für Handschuhe des Letzten Wachpostens",110686
+"Zweihand-Platz 5: Schwarz",110687
 "Kriegerdenkmal-Hammer",110689
 "Gestirntes Sonnenwend-Gewehr",110693
 "Einhand-Platz 6: Leer",110694
@@ -74641,6 +74654,7 @@
 "Himmlischer Monument-Streitkolben",110702
 "Torverbindung Turm des Zauberers",110703
 "Monument-Flammenschale",110704
+"Einhand-Platz 4: Schwarz",110709
 "Offiziersandenken-Kurzbogen",110710
 "Torverbindung Bitterfrost-Grenzland",110711
 "Himmlischer Monument-Fackel",110713
@@ -74649,13 +74663,16 @@
 "Skin für Flammenzauberer-Gewehr",110717
 "Infinirarium-Vorhang",110718
 "Offiziersandenken-Langbogen",110719
+"Einhand-Platz 1: Grau",110720
 "Zweihand-Platz 4: Leer",110722
 "Skin für Sonnenkern-Zepter",110723
+"Zweihand-Platz 2: Grau",110724
 "Torverbindung Draconis Mons",110727
 "Gestirnter Sonnenwend-Schild",110728
 "Skin für Flammenzauberer-Langbogen",110729
 "Zweihand-Platz 4: Standard",110730
 "Kriegerdenkmal-Fackel",110732
+"Einhand-Platz 5: Grau",110734
 "Kriegerdenkmal-Zepter",110735
 "Skin für Flammenzauberer-Stab",110736
 "Monument-Banner des Helden – WvW",110737
@@ -74663,6 +74680,8 @@
 "Zweihand-Platz 1: Weiß",110748
 "Kiste mit Wams der Schnee-Ebene",110753
 "Kriegerdenkmal-Fokus",110755
+"Zweihand-Platz 1: Grau",110757
+"Einhand-Platz 3: Grau",110760
 "Kriegerdenkmal-Langbogen",110761
 "Einhand-Platz 4: Leer",110763
 "Legendären Händler freischalten 1",110765
@@ -74677,12 +74696,15 @@
 "Monument-Funke: Sucher-Standard",110779
 "Offiziersandenken-Kriegshorn",110780
 "Skin für Sonnenkern-Gewehr",110781
+"Rezept: Monument-Banner der Legende – PvP",110784
 "Monument-Wand B",110787
 "Zweihand-Platz 6: Weiß",110788
 "Rezept: Monument-Banner des Helden – PvP",110790
 "Briefbote des Zauberers",110793
 "Himmlischer Monument-Schild",110794
+"Einhand-Platz 6: Grau",110795
 "Zweihand-Platz 5: Weiß",110797
+"Einhand-Platz 4: Grau",110800
 "Mini Weiße Langhaarkatze",110806
 "Skin für Flammenzauberer-Speer",110807
 "Rezept: Monument-Banner des Helden – Kern",110808
@@ -74696,10 +74718,12 @@
 "Kriegerdenkmal-Axt",110821
 "Skin für Sonnenkern-Kurzbogen",110822
 "Skin für Sonnenkern-Fackel",110823
+"Monument-Banner der Legende – WvW",110824
 "Einhand-Platz 1: Leer",110825
 "Monument-Flammenschalen-Säule",110826
 "Kriegerdenkmal-Pistole",110833
 "Kriegerdenkmal-Schild",110835
+"Monument-Banner der Legende – PvP",110836
 "Einhand-Platz 1: Weiß",110837
 "Wams der Schnee-Ebene",110840
 "Zweihand-Platz 3: Leer",110843
@@ -74711,9 +74735,12 @@
 "Monument-Banner – Kern",110855
 "Skin für Sonnenkern-Schild",110856
 "Schild des Uralten Champions",110857
+"Zweihand-Platz 2: Schwarz",110858
 "Torverbindung Donnerkopf-Gipfel",110859
 "Heiliger Sonnenwend-Speer",110860
+"Zweihand-Platz 6: Grau",110861
 "Ewigkeits-Schild",110862
+"Zweihand-Platz 6: Schwarz",110864
 "Skin für Flammenzauberer-Kurzbogen",110865
 "Gestirnte Sonnenwend-Fackel",110867
 "Rezept: Monument-Flammenschalen-Säule",110869
@@ -74731,10 +74758,12 @@
 "Einhand-Platz 5: Leer",110891
 "Torverbindung Zaubersängerlände",110893
 "Skin für Flammenzauberer-Großschwert",110896
+"Einhand-Platz 3: Schwarz",110899
 "Einhand-Platz 3: Weiß",110901
 "Zweihand-Platz 1: Leer",110903
 "Gestirntes Sonnenwend-Kriegshorn",110904
 "Rezept: Monument-Wand C",110905
+"Zweihand-Platz 5: Grau",110906
 "Himmlischer Monument-Kriegshorn",110907
 "Himmlischer Monument-Stab",110908
 "Jade-Bot-Werkbank freischalten",110910
@@ -74748,6 +74777,7 @@
 "Rezept: Monument-Wand A",110921
 "Schwert des Uralten Champions",110922
 "Himmlischer Monument-Dolch",110923
+"Monument-Funke: Tiefstschwarz",110925
 "Offiziersandenken-Hammer",110926
 "Zweihand-Platz 4: Weiß",110932
 "Zweihand-Platz 2: Weiß",110934
@@ -74759,7 +74789,10 @@
 "Skin für Schultern des Letzten Wachpostens",110941
 "Kriegerdenkmal-Dolch",110943
 "Skin für Flammenzauberer--Axt",110945
+"Monument-Funke: Steinnebel-Grau",110946
+"Einhand-Platz 2: Grau",110947
 "Gestirntes Sonnenwend-Zepter",110948
+"Einhand-Platz 5: Schwarz",110949
 "Rezept: Infinirarium-Vorhang",110951
 "Himmlischer Monument-Zepter",110952
 "Monument-Funke: Blendweiß",110953

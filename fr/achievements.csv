@@ -8376,13 +8376,18 @@
 "Prouesse JcJ : matchs Forteresse II",9510
 "Entraîneur de maîtrises : Tyrie centrale",9512
 "Razziafelis de compagnie",9513
+"Foule d'événements : convergences",9517
 "Protecteur de monde : éliminations de joueurs",9518
 "Maîtrise des Contrées sauvages d'argent",9519
+"Protecteur de monde : conquérant des forts",9522
 "Finisseur d'histoire de \"Secrets of the Obscure\"",9524
 "Amulette légendaire : Transcendance",9526
 "Vive le camping : niveau 3",9528
 "Ère du JcJ : archétypes libres",9529
+"Protecteur de monde : conquérant des châteaux",9530
+"Protecteur de monde : conquérant des tours",9533
 "Propriétaire d'arme légendaire : Tyrie centrale",9534
+"Maîtrise des Hauts Faits du Monde contre Monde",9535
 "Fana de miniatures",9540
 "Armure légendaire : héros triomphant",9543
 "Maîtrise du Repli du dragon",9544
@@ -8390,12 +8395,15 @@
 "Entraîneur de maîtrises : Heart of Thorns",9547
 "Maîtrise de la Cimesèche",9552
 "Préparatifs de combat",9553
+"Protecteur de monde : conquérant des forts",9563
 "Maître des maîtrises : Path of Fire",9566
 "Ère fractale : archétypes libres",9567
 "Dieu parmi les Hommes",9571
+"Protecteur de monde : défenseur d'objectifs",9573
 "Armure légendaire : obsidienne",9579
 "Spécialiste des cartes JcJ",9580
 "Foule d'événements : méta-succès de festival annuel",9582
+"Protecteur de monde : conquérant d'objectifs",9583
 "Achèvement de carte : cœurs de renommée terminés",9584
 "Ère du McM : archétypes libres",9587
 "Maîtrise des Hauts Faits des fondamentaux",9588
@@ -8413,6 +8421,7 @@
 "Protecteur de monde : éliminations de joueurs",9632
 "Amulette légendaire : Tenue du champion prismatique",9635
 "Tout ce que nous voyons est à nous : niveau 3",9637
+"Maîtrise des Hauts Faits des Hauts Faits",9639
 "Achèvement de carte : défis de héros terminés",9641
 "Fouilleur d'histoire secondaire : End of Dragons",9644
 "Propriétaire d'arme légendaire",9646
@@ -8421,11 +8430,13 @@
 "Adepte des fractales",9654
 "Prenez tout ce que vous voyez : niveau 3",9655
 "Achèvement de carte : sites remarquables découverts",9656
+"Protecteur de monde : destructeur de caravanes",9657
 "Finisseur d'histoire de la saison 2",9658
 "Vestibule des esprits",9664
 "Prouesse JcJ : victoires en matchs classés I",9668
 "Véritable dépensier : les fondamentaux",9677
 "Conquérant : niveau 21",9680
+"Protecteur de monde : conquérant des tours",9681
 "Maître des puzzles de saut",9682
 "Préparatifs légendaires",9686
 "Accessoire légendaire : Stella Radians",9692
@@ -8440,12 +8451,14 @@
 "Prouesse JcJ : matchs Forteresse II",9708
 "Maître des maîtrises : Épopée du givre",9710
 "Propriétaire de sac à dos légendaire",9711
+"Triple champion de JcJ",9713
 "Maîtrise des Hauts Faits du Monde contre Monde",9715
 "Prouesse JcJ : matchs Avancée I",9716
 "Prenez tout ce que vous voyez : niveau 3",9717
 "Maîtrise du Domaine de Vabbi",9720
 "Accessoire légendaire : Discorde infinie",9722
 "Propriétaire de pièce d'armure légendaire",9723
+"Protecteur de monde : conquérant des châteaux",9724
 "Finisseur d'histoire secondaire de la saison 3 du Monde vivant",9727
 "Arme légendaire – Triple menace",9729
 "Achèvement de carte : cœurs de renommée terminés",9732
@@ -8463,12 +8476,15 @@
 "Participant au classement de la ligue JcJ",9764
 "Entraîneur de maîtrises : Épopée du givre",9765
 "Accomplisseur respecté",9766
+"Protecteur de monde : conquérant des camps",9767
 "Foule d'événements : finisseur de fractales",9769
 "Prouesse JcJ : matchs Forteresse I",9770
+"Foule d'événements : intervention d'urgence tyrienne",9771
 "Roi du château : niveau 3",9772
 "Armure légendaire : héros triomphant",9773
 "Ramassage : mondial",9774
 "Propriétaire de sac à dos légendaire : Ad Infinitum",9782
+"Prouesse JcJ : matchs Avancée II",9790
 "Propriétaire d'arme légendaire : Castora",9791
 "Maîtrise de l'Oasis de cristal",9792
 "Maître des maîtrises : saison 1",9794
@@ -8476,6 +8492,7 @@
 "Achèvement de carte : sites remarquables découverts",9798
 "Finisseur de collections de spécialisation : Path of Fire",9799
 "Prouesse JcJ : gladiateur des Brumes II",9805
+"Maîtrise des Hauts Faits du Joueur contre Joueur",9806
 "Foule d'événements : méta-succès de festival annuel",9812
 "Entraîneur de maîtrises : Janthir Wilds",9813
 "Maîtrise des Hauts Faits du Joueur contre Joueur",9819
@@ -8501,6 +8518,7 @@
 "Finisseur de collections de spécialisation : Heart of Thorns",9874
 "Achèvement de carte : défis de héros terminés",9877
 "Plus près des étoiles",9879
+"Prouesse JcJ : victoires en matchs classés II",9882
 "Achèvement de carte : cartes terminées",9883
 "Propriétaire d'anneau légendaire",9884
 "Propriétaire d'ensemble d'armure légendaire",9885
@@ -8512,6 +8530,7 @@
 "Anneau légendaire : Confluence",9895
 "Finisseur de combat de raid : End of Dragons",9896
 "Propriétaire de pièce d'armure légendaire",9897
+"Protecteur de monde : destructeur de caravanes",9899
 "Sac à dos légendaire : Porteguerre",9902
 "Préparatifs d'exploration",9905
 "Gladiateur : niveau 5",9908
@@ -8519,6 +8538,7 @@
 "Foule d'événements : finisseur d'événements tyriens",9919
 "Que l'aventure commence",9923
 "Gladiateur : niveau 5",9925
+"Protecteur de monde : conquérant des camps",9930
 "Amulette légendaire : Transcendance",9934
 "Accessoire légendaire : Vision",9935
 "Fana de miniatures",9938
@@ -8530,6 +8550,7 @@
 "Foule d'événements : finisseur de fractales",9950
 "Finisseur de mini donjon d'Elona",9952
 "Divinité du McM",9953
+"Prouesse JcJ : pourfendeur des Brumes II",9955
 "Que l'aventure commence",9961
 "Anneau légendaire : Coalescence",9964
 "Finisseur de combat de raid : Épopée du givre",9965
@@ -8553,6 +8574,7 @@
 "Commandement suprême",10025
 "Repaire de Zommoros",10026
 "Pourfendeur : niveau 27",10030
+"Protecteur de monde : conquérant d'objectifs",10032
 "Foule d'événements : finisseur d'événements tyriens",10033
 "Propriétaire d'anneau légendaire",10037
 "Achèvement de carte : points de passage déverrouillés",10038
@@ -8568,6 +8590,7 @@
 "Finisseur de collections de spécialisation : End of Dragons",10065
 "Achèvement de carte : panoramas découverts",10068
 "Ce n'est pas la place qui manque ici : niveau 3",10070
+"Prouesse JcJ : matchs Avancée II",10072
 "Spécialiste des cartes JcJ",10073
 "Prouesse JcJ : matchs Avancée I",10075
 "Maîtrise des Hauts Faits des fondamentaux",10076
@@ -8577,11 +8600,14 @@
 "Propriétaire d'arme légendaire",10083
 "Foule d'événements : scelleur de brèches de la Tyrie",10085
 "À la pointe de la mode",10087
+"Protecteur de monde : défenseur d'objectifs",10088
+"Triple champion de JcJ",10089
 "Prouesse JcJ : conquérant des Brumes",10091
 "Sanctuaire de Nabkha",10093
 "Finisseur d'histoire de \"End of Dragons\"",10095
 "Arme légendaire : Heart of Thorns",10096
 "Prouesse JcJ : victoires en matchs classés I",10098
+"Prouesse JcJ : pourfendeur des Brumes II",10099
 "Prouesse JcJ : matchs Forteresse I",10100
 "Fana des raids en session rapide",10101
 "Ce n'est pas la place qui manque ici : niveau 3",10105
